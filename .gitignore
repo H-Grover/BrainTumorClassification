@@ -1,0 +1,4 @@
+venv/
+venv_lrp/
+Brain_MRI_Dataset/
+.DS_Store
